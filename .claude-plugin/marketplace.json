@@ -1,0 +1,28 @@
+{
+  "name": "porter-youtube-analytics",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-youtube-analytics",
+      "displayName": "YouTube Analytics by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Use YouTube Analytics to compare watch time and average viewing duration across videos. Identify topics that keep viewers watching longer.",
+      "category": "marketing",
+      "tags": [
+        "youtube",
+        "youtube-analytics",
+        "video-analytics",
+        "watch-time",
+        "top-videos",
+        "views"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-youtube-analytics-plugin"
+    }
+  ]
+}
