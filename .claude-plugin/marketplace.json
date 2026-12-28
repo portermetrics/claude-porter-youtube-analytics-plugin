@@ -22,7 +22,8 @@
         "views"
       ],
       "homepage": "https://mcp.portermetrics.com/install",
-      "repository": "https://github.com/portermetrics/claude-porter-youtube-analytics-plugin"
+      "repository": "https://github.com/portermetrics/claude-porter-youtube-analytics-plugin",
+      "license": "LicenseRef-Proprietary"
     }
   ]
 }
