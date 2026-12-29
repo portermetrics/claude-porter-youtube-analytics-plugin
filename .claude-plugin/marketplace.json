@@ -10,7 +10,7 @@
       "name": "porter-youtube-analytics",
       "displayName": "YouTube Analytics by Porter Metrics",
       "source": "./",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "description": "Use YouTube Analytics to compare watch time and average viewing duration across videos. Identify topics that keep viewers watching longer.",
       "category": "marketing",
       "tags": [
